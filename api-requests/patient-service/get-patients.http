@@ -1,0 +1,5 @@
+### GET request to get all patients
+GET http://lb-1771429f.elb.localhost.localstack.cloud:4004/api/patients
+Authorization: Bearer {{token}}
+
+###lb-1771429f.elb.localhost.localstack.cloud

@@ -1,0 +1,13 @@
+
+### Post request to create patient
+POST http://lb-1771429f.elb.localhost.localstack.cloud:4004/api/patients
+Content-Type: application/json
+Authorization: Bearer {{token}}
+
+{
+  "name": "Vito",
+  "email": "vito1972@gmail.com",
+  "address": "Street 145 H.No 2",
+  "dateOfBirth": "2003-02-22",
+  "registeredDate": "2022-11-10"
+}
